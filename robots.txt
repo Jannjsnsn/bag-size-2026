@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /admin
+Allow: /
+Sitemap: https://jannjsnsn.github.io/bag-size-2026/sitemap.xml
